@@ -1,0 +1,63 @@
+[late_delivery]
+By the time the {p} reached me I'd already left for work. It came ninety minutes after the slot closed.
+My receipt says the {p} would be here by four. It's nearly six and the driver hasn't reached my street.
+The countdown for the {p} hit zero ages ago. Now it just says arriving shortly, can someone check the route?
+[hinglish]
+Jab tak {p} ghar pahuncha tab tak main office nikal chuka tha. Dedh ghanta late kyun hua aaj?
+Chaar baje ka bola tha aur ab chhe bajne wale hain. Mere {p} ki delivery aur kitni late hogi?
+
+[missing_item]
+I laid everything out on the kitchen counter to compare it with the receipt. Where's the {p} I paid for?
+The driver brought back a bag he left in the van, but even that one didn't contain my {p}.
+I'm looking at three units of the {p} in the order history and only two in front of me.
+[hinglish]
+Kitchen mein sab nikaal ke list se milaya toh {p} gayab hai. Uska paisa bhi bill mein laga hai.
+Teen mangwaye the aur mere paas do hi hain. Kya {p} ka bacha hua packet alag se aa raha hai?
+
+[damaged_item]
+Someone stacked a heavy box on my {p} during delivery. The pack has split right down the middle.
+You can see through a puncture in the wrapping of the {p}. It was like this at handover.
+The pack of {p} arrived with the top seam wide open. I took a picture before removing anything.
+[hinglish]
+Upar bhaari carton rakhne se {p} ka packet beech se phat gaya hai. Aise mein exchange possible hai kya?
+Abhi parcel haath mein liya aur dekha ki {p} ka pack upar se poora khula hua hai. Seal toot chuki hai.
+
+[wrong_item]
+The sticker on the bag names the {p} I chose, but the contents belong to a completely different product line.
+I chose a full size pack of {p} and got a sample size in my parcel. Can I exchange it?
+The shop replaced the {p} with something I never selected. I need the original product on my invoice.
+[hinglish]
+Sticker par toh {p} likha hai par andar se doosra product nikla hai. Sahi cheez kaise milegi ab?
+Store waale ne apni taraf se {p} badal diya. Maine jo choose kiya tha wahi chahiye, substitute nahi.
+
+[refund_status]
+The credit for my returned {p} was due on Friday. It's Monday now. Could you trace where the money went?
+My refund for the {p} has a transaction number but no credit date. Is the bank transfer still in progress?
+A support agent said the money for my {p} had been released. How can I track it from here?
+[hinglish]
+Friday ko {p} ke paise wapas milne the, aaj Monday hai. Zara pata karoge refund kahan atka hai?
+Return ke baad {p} ka refund number toh aa gaya lekin credit ki date blank hai. Paisa kab milega?
+
+[payment_issue]
+The QR code expired while I was paying for the {p}. The money left my account anyway. Did it reach you?
+There are two identical charges a minute apart on my card for a single purchase of the {p}.
+Every time I approve the payment for the {p} in my bank app your screen sends me back to pay again.
+[hinglish]
+QR expire ho gaya tha phir bhi {p} ke paise account se nikal gaye. Aapko payment mili ya nahi?
+Ek minute ke gap mein {p} ke liye do debit alerts aaye hain. Maine toh sirf ek baar pay kiya tha.
+
+[cancel_order]
+My train was rescheduled so I won't be around to receive the {p}. Please cancel this booking altogether.
+I checked out with the {p} still in my basket by accident. I'd like to void the entire order.
+Please withdraw my request for the {p}. I tried cancelling through my order history but the link just opens a blank page.
+[hinglish]
+Train ka time badal gaya hai aur main ghar par nahi milunga. Aap {p} ki booking cancel kar dena please.
+Cart se {p} hatana bhool gaya tha aur checkout ho gaya. Ab poora order cancel karna chahta hoon.
+
+[other]
+Can I collect the {p} from a nearby store myself instead of choosing a home delivery slot?
+I want to post a review of the {p} with a photo. Is there a limit on the image size?
+Is there a way to hide the price of the {p} on a gift receipt while keeping the original bill for myself?
+[hinglish]
+Kya main khud store se {p} le sakta hoon? Home delivery ke alawa pickup ka option bhi hai kya?
+Mujhe {p} ke review ke saath photo daalni hai. App mein kitne MB tak ki file chalti hai?

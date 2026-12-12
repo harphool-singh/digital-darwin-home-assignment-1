@@ -1,0 +1,16 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.56.2",
+    "tokenizers": "0.22.0",
+    "accelerate": "1.10.1",
+    "peft": "0.17.1",
+    "huggingface-hub": "0.34.4",
+    "matplotlib": "3.10.0"
+  },
+  "gpu": "Tesla T4",
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 23
+}

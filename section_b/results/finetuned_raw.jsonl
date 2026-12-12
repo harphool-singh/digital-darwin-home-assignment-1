@@ -1,0 +1,200 @@
+{"id": "test-0001", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"ORD980410\", \"product_name\": \"sach bolun\", \"city\": \"New Delhi\", \"amount_inr\": null}"}
+{"id": "test-0002", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"OD-863634\", \"product_name\": null, \"city\": \"Sikar\", \"amount_inr\": 1541}"}
+{"id": "test-0003", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"SM486466\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"Nagpur\", \"amount_inr\": 1152}"}
+{"id": "test-0004", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"ghar pahuncha\", \"city\": null, \"amount_inr\": 390}"}
+{"id": "test-0005", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"OD-718642\", \"product_name\": null, \"city\": null, \"amount_inr\": 530}"}
+{"id": "test-0006", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"IN-359758-A\", \"product_name\": \"rolled oats\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0007", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"418972\", \"product_name\": \"soy chunks\", \"city\": null, \"amount_inr\": 150}"}
+{"id": "test-0008", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": \"ORD354316\", \"product_name\": \"soy chunks\", \"city\": null, \"amount_inr\": 785}"}
+{"id": "test-0009", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"OD-873883\", \"product_name\": \"pasta\", \"city\": null, \"amount_inr\": 150}"}
+{"id": "test-0010", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"Q938548X\", \"product_name\": \"kashmiri chilli powder\", \"city\": null, \"amount_inr\": 1364.5}"}
+{"id": "test-0011", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"SM823418\", \"product_name\": \"atta\", \"city\": \"Gurugram\", \"amount_inr\": 1062}"}
+{"id": "test-0012", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0013", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": \"Q535458X\", \"product_name\": \"atta\", \"city\": \"Thane\", \"amount_inr\": 1412.99}"}
+{"id": "test-0014", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"Q990694X\", \"product_name\": \"atta\", \"city\": \"Pune\", \"amount_inr\": 325}"}
+{"id": "test-0015", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"OD-360751\", \"product_name\": \"besan\", \"city\": \"Noida\", \"amount_inr\": 1200}"}
+{"id": "test-0016", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"OD-526535\", \"product_name\": \"cashew nuts\", \"city\": null, \"amount_inr\": 1513.75}"}
+{"id": "test-0017", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"noodles\", \"city\": null, \"amount_inr\": 249}"}
+{"id": "test-0018", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"Q777894X\", \"product_name\": \"rolled oats\", \"city\": \"Greater Noida\", \"amount_inr\": 1656}"}
+{"id": "test-0019", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"SM928938\", \"product_name\": \"basmati rice\", \"city\": \"Lucknow\", \"amount_inr\": null}"}
+{"id": "test-0020", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0021", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"OD-373321\", \"product_name\": \"curd\", \"city\": \"Bengaluru\", \"amount_inr\": 943}"}
+{"id": "test-0022", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"Q268977X\", \"product_name\": \"almond milk\", \"city\": \"Bhopal\", \"amount_inr\": 746}"}
+{"id": "test-0023", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": \"OD-675686\", \"product_name\": null, \"city\": \"Mysuru\", \"amount_inr\": 1666}"}
+{"id": "test-0024", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"detergent powder\", \"city\": \"Kota\", \"amount_inr\": 399}"}
+{"id": "test-0025", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"IN-616440-A\", \"product_name\": null, \"city\": \"Visakhapatnam\", \"amount_inr\": 1461}"}
+{"id": "test-0026", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-854459-A\", \"product_name\": \"dog food\", \"city\": null, \"amount_inr\": 1688}"}
+{"id": "test-0027", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"atta\", \"city\": \"Nagpur\", \"amount_inr\": 795}"}
+{"id": "test-0028", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": null, \"city\": \"Indore\", \"amount_inr\": 668}"}
+{"id": "test-0029", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": \"OD-318991\", \"product_name\": \"sunflower oil\", \"city\": \"Kochi\", \"amount_inr\": 1007}"}
+{"id": "test-0030", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"853894\", \"product_name\": \"turmeric powder\", \"city\": \"Kota\", \"amount_inr\": 421.99}"}
+{"id": "test-0031", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": \"IN-379634-A\", \"product_name\": \"soy chunks\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0032", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"243235\", \"product_name\": \"besan\", \"city\": \"Chennai\", \"amount_inr\": 536}"}
+{"id": "test-0033", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"OD-855605\", \"product_name\": \"whole wheat flour\", \"city\": null, \"amount_inr\": 266}"}
+{"id": "test-0034", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": \"ORD785024\", \"product_name\": \"ghee\", \"city\": \"Faridabad\", \"amount_inr\": 123}"}
+{"id": "test-0035", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0036", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"ORD994251\", \"product_name\": \"milk\", \"city\": \"Delhi\", \"amount_inr\": null}"}
+{"id": "test-0037", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM192708\", \"product_name\": \"chaar baje\", \"city\": \"Nagpur\", \"amount_inr\": 1601}"}
+{"id": "test-0038", "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": \"OD-554484\", \"product_name\": \"sugar\", \"city\": null, \"amount_inr\": 1119}"}
+{"id": "test-0039", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"green tea\", \"city\": null, \"amount_inr\": 1205.99}"}
+{"id": "test-0040", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"IN-882789-A\", \"product_name\": \"sugar\", \"city\": \"Nagpur\", \"amount_inr\": 249}"}
+{"id": "test-0041", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"ORD822117\", \"product_name\": \"jeera\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0042", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"350613\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"New Delhi\", \"amount_inr\": 533}"}
+{"id": "test-0043", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"OD-265030\", \"product_name\": \"soy chunks\", \"city\": \"Lucknow\", \"amount_inr\": 268}"}
+{"id": "test-0044", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"ORD567914\", \"product_name\": \"rajma\", \"city\": \"Kochi\", \"amount_inr\": 486}"}
+{"id": "test-0045", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"coffee\", \"city\": \"Greater Noida\", \"amount_inr\": 1582}"}
+{"id": "test-0046", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-664453\", \"product_name\": \"dishwash gel\", \"city\": \"Kitchen\", \"amount_inr\": 389}"}
+{"id": "test-0047", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"sugar\", \"city\": null, \"amount_inr\": 1105}"}
+{"id": "test-0048", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"SM398453\", \"product_name\": \"coconut oil\", \"city\": \"Noida\", \"amount_inr\": 1663}"}
+{"id": "test-0049", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-207815-A\", \"product_name\": \"coffee\", \"city\": \"Jaipur\", \"amount_inr\": 1521}"}
+{"id": "test-0050", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"Q734819X\", \"product_name\": \"face wash\", \"city\": \"Greater Noida\", \"amount_inr\": 99.75}"}
+{"id": "test-0051", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"popcorn\", \"city\": \"Greater Noida\", \"amount_inr\": 150.99}"}
+{"id": "test-0052", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"523339\", \"product_name\": null, \"city\": null, \"amount_inr\": 150}"}
+{"id": "test-0053", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"586900\", \"product_name\": \"dog food\", \"city\": \"Jaipur\", \"amount_inr\": null}"}
+{"id": "test-0054", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"452792\", \"product_name\": \"milk\", \"city\": \"Lucknow\", \"amount_inr\": 686}"}
+{"id": "test-0055", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-789125-A\", \"product_name\": \"atta\", \"city\": \"Kitchen\", \"amount_inr\": null}"}
+{"id": "test-0056", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"ORD295636\", \"product_name\": \"coffee\", \"city\": \"Delhi\", \"amount_inr\": null}"}
+{"id": "test-0057", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"ORD990736\", \"product_name\": \"rolled oats\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0058", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"oat milk\", \"city\": \"Greater Noida\", \"amount_inr\": null}"}
+{"id": "test-0059", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"Q484306X\", \"product_name\": \"besan\", \"city\": \"Lucknow\", \"amount_inr\": 1200}"}
+{"id": "test-0060", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD738326\", \"product_name\": \"face wash\", \"city\": \"Bhopal\", \"amount_inr\": 174}"}
+{"id": "test-0061", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"peanut butter\", \"city\": \"Bhopal\", \"amount_inr\": 1309}"}
+{"id": "test-0062", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"oat milk\", \"city\": \"Hyderabad\", \"amount_inr\": null}"}
+{"id": "test-0063", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"SM540773\", \"product_name\": \"shampoo\", \"city\": \"Ranchi\", \"amount_inr\": null}"}
+{"id": "test-0064", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"rolled oats\", \"city\": \"Navi Mumbai\", \"amount_inr\": 192}"}
+{"id": "test-0065", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"IN-905396-A\", \"product_name\": \"rolled oats\", \"city\": \"Bhopal\", \"amount_inr\": 150}"}
+{"id": "test-0066", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"bhaari\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0067", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": \"609429\", \"product_name\": \"turmeric powder\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0068", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-972878-A\", \"product_name\": \"almond milk\", \"city\": \"Kolkata\", \"amount_inr\": null}"}
+{"id": "test-0069", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"Q332395X\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0070", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"OD-184633\", \"product_name\": \"oat milk\", \"city\": \"Visakhapatnam\", \"amount_inr\": 1165}"}
+{"id": "test-0071", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"Q634647X\", \"product_name\": \"brown bread\", \"city\": null, \"amount_inr\": 986}"}
+{"id": "test-0072", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD130129\", \"product_name\": \"sunflower oil\", \"city\": null, \"amount_inr\": 496}"}
+{"id": "test-0073", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"SM816146\", \"product_name\": \"whole wheat flour\", \"city\": \"New Delhi\", \"amount_inr\": null}"}
+{"id": "test-0074", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": \"Chennai\", \"amount_inr\": null}"}
+{"id": "test-0075", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"IN-877130-A\", \"product_name\": \"cumin seeds\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0076", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"atta\", \"city\": \"Bengaluru\", \"amount_inr\": 699}"}
+{"id": "test-0077", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0078", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"728032\", \"product_name\": null, \"city\": null, \"amount_inr\": 249}"}
+{"id": "test-0079", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": 494}"}
+{"id": "test-0080", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"OD-204190\", \"product_name\": \"cashew nuts\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0081", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-222285-A\", \"product_name\": \"dishwash gel\", \"city\": \"Chennai\", \"amount_inr\": null}"}
+{"id": "test-0082", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": \"ORD554383\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"Indore\", \"amount_inr\": 1303}"}
+{"id": "test-0083", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0084", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": \"SM505636\", \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0085", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM440392\", \"product_name\": null, \"city\": \"Visakhapatnam\", \"amount_inr\": 99}"}
+{"id": "test-0086", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"IN-400567-A\", \"product_name\": \"cashew nuts\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0087", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": \"OD-580864\", \"product_name\": \"cashew nuts\", \"city\": null, \"amount_inr\": 399}"}
+{"id": "test-0088", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": \"IN-369205-A\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"Chandigarh\", \"amount_inr\": null}"}
+{"id": "test-0089", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0090", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"IN-139307-A\", \"product_name\": \"oat milk\", \"city\": \"Kolkata\", \"amount_inr\": 55}"}
+{"id": "test-0091", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"SM383233\", \"product_name\": \"peanut butter\", \"city\": null, \"amount_inr\": 150}"}
+{"id": "test-0092", "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": \"Q615227X\", \"product_name\": \"poha\", \"city\": null, \"amount_inr\": 612}"}
+{"id": "test-0093", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD431009\", \"product_name\": \"garam masala\", \"city\": null, \"amount_inr\": 1200.5}"}
+{"id": "test-0094", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0095", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0096", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"chunks\", \"city\": \"Navi Mumbai\", \"amount_inr\": null}"}
+{"id": "test-0097", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": \"ORD418000\", \"product_name\": null, \"city\": null, \"amount_inr\": 99}"}
+{"id": "test-0098", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"Q967706X\", \"product_name\": \"atta\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0099", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"paneer\", \"city\": \"Chennai\", \"amount_inr\": null}"}
+{"id": "test-0100", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"OD-403666\", \"product_name\": \"soy chunks\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0101", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"SM949737\", \"product_name\": null, \"city\": null, \"amount_inr\": 550.75}"}
+{"id": "test-0102", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": \"IN-917171-A\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0103", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-907139-A\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0104", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0105", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0106", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"ORD494548\", \"product_name\": \"besan\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}"}
+{"id": "test-0107", "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"Q647171X\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"kashmir\", \"amount_inr\": 399}"}
+{"id": "test-0108", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0109", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"popcorn\", \"city\": \"Jaipur\", \"amount_inr\": 1280}"}
+{"id": "test-0110", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"atta\", \"city\": \"New Delhi\", \"amount_inr\": null}"}
+{"id": "test-0111", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"ORD468826\", \"product_name\": null, \"city\": null, \"amount_inr\": 1200}"}
+{"id": "test-0112", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"ORD869750\", \"product_name\": \"tea\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}"}
+{"id": "test-0113", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"199440\", \"product_name\": \"coffee hatana\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0114", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0115", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"Q706352X\", \"product_name\": \"rock salt\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}"}
+{"id": "test-0116", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"ORD627207\", \"product_name\": \"kashmiri chilli powder\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0117", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"ORD963636\", \"product_name\": \"atta\", \"city\": null, \"amount_inr\": 1282.99}"}
+{"id": "test-0118", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-544352-A\", \"product_name\": \"sunflower oil\", \"city\": \"Delhi\", \"amount_inr\": null}"}
+{"id": "test-0119", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"Q943031X\", \"product_name\": \"baby wipes\", \"city\": null, \"amount_inr\": 500}"}
+{"id": "test-0120", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"Q355773X\", \"product_name\": \"sunflower oil\", \"city\": \"Kochi\", \"amount_inr\": null}"}
+{"id": "test-0121", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"ORD983854\", \"product_name\": \"garam masala\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0122", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"sticker\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0123", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"noodles\", \"city\": \"Raipur\", \"amount_inr\": null}"}
+{"id": "test-0124", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0125", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"shampoo\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0126", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"SM307291\", \"product_name\": \"filter coffee\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0127", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": \"Q611672X\", \"product_name\": \"curd\", \"city\": null, \"amount_inr\": 1465}"}
+{"id": "test-0128", "raw": "{\"intent\": \"void\", \"sentiment\": \"negative\", \"order_id\": \"IN-426136-A\", \"product_name\": \"paneer\", \"city\": \"Greater Noida\", \"amount_inr\": 1166}"}
+{"id": "test-0129", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"OD-676952\", \"product_name\": \"peanut butter\", \"city\": \"Visakhapatnam\", \"amount_inr\": 249}"}
+{"id": "test-0130", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"OD-819943\", \"product_name\": null, \"city\": \"Jaipur\", \"amount_inr\": null}"}
+{"id": "test-0131", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": \"SM149830\", \"product_name\": \"whole wheat flour\", \"city\": \"New Delhi\", \"amount_inr\": null}"}
+{"id": "test-0132", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"SM169351\", \"product_name\": null, \"city\": \"Greater Noida\", \"amount_inr\": null}"}
+{"id": "test-0133", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"SM356386\", \"product_name\": \"poha\", \"city\": \"Visakhapatnam\", \"amount_inr\": 877}"}
+{"id": "test-0134", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"ORD757531\", \"product_name\": null, \"city\": \"Sikar\", \"amount_inr\": 1623}"}
+{"id": "test-0135", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"IN-112809-A\", \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0136", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-321308\", \"product_name\": \"cumin seeds\", \"city\": \"Lucknow\", \"amount_inr\": 1562}"}
+{"id": "test-0137", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"ORD188956\", \"product_name\": \"rajma\", \"city\": \"Greater Noida\", \"amount_inr\": 500}"}
+{"id": "test-0138", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"SM374397\", \"product_name\": \"chunks\", \"city\": \"Greater Noida\", \"amount_inr\": 986}"}
+{"id": "test-0139", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"903612\", \"product_name\": \"sugar\", \"city\": \"Bengaluru\", \"amount_inr\": 296}"}
+{"id": "test-0140", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"OD-717258\", \"product_name\": \"baby wipes\", \"city\": \"Pune\", \"amount_inr\": 500}"}
+{"id": "test-0141", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"curd\", \"city\": null, \"amount_inr\": 511}"}
+{"id": "test-0142", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"IN-432854-A\", \"product_name\": \"sticker\", \"city\": \"Ranchi\", \"amount_inr\": null}"}
+{"id": "test-0143", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"chilli powder\", \"city\": \"Pune\", \"amount_inr\": 1581}"}
+{"id": "test-0144", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"503907\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": 249}"}
+{"id": "test-0145", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"831813\", \"product_name\": \"rolled oats\", \"city\": null, \"amount_inr\": 500}"}
+{"id": "test-0146", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"IN-779832-A\", \"product_name\": \"coffee\", \"city\": \"Ahmedabad\", \"amount_inr\": null}"}
+{"id": "test-0147", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": \"Chandigarh\", \"amount_inr\": 753}"}
+{"id": "test-0148", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-831977-A\", \"product_name\": \"cheez\", \"city\": \"Ahmedabad\", \"amount_inr\": 99}"}
+{"id": "test-0149", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"toor dal\", \"city\": \"Jaipur\", \"amount_inr\": null}"}
+{"id": "test-0150", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"IN-207261-A\", \"product_name\": \"basmati rice\", \"city\": \"Visakhapatnam\", \"amount_inr\": 150}"}
+{"id": "test-0151", "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"popcorn\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0152", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM649778\", \"product_name\": \"green tea\", \"city\": \"Ranchi\", \"amount_inr\": 1343}"}
+{"id": "test-0153", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"Q193340X\", \"product_name\": \"filter coffee\", \"city\": \"Pune\", \"amount_inr\": 698}"}
+{"id": "test-0154", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0155", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"392006\", \"product_name\": \"kashmiri chilli powder\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0156", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"IN-125562-A\", \"product_name\": \"soy chunks\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0157", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"IN-843939-A\", \"product_name\": null, \"city\": \"New Delhi\", \"amount_inr\": 55}"}
+{"id": "test-0158", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"almond milk\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0159", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": \"SM409076\", \"product_name\": \"rajma\", \"city\": \"Noida\", \"amount_inr\": 699}"}
+{"id": "test-0160", "raw": "{\"intent\": \"void\", \"sentiment\": \"positive\", \"order_id\": \"OD-379987\", \"product_name\": \"red chilli powder\", \"city\": \"Greater Noida\", \"amount_inr\": null}"}
+{"id": "test-0161", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"Q740331X\", \"product_name\": \"coconut oil\", \"city\": null, \"amount_inr\": 667.75}"}
+{"id": "test-0162", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"negative\", \"order_id\": \"SM847861\", \"product_name\": null, \"city\": \"Chennai\", \"amount_inr\": 703}"}
+{"id": "test-0163", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD336908\", \"product_name\": \"popcorn\", \"city\": \"Navi Mumbai\", \"amount_inr\": null}"}
+{"id": "test-0164", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"436178\", \"product_name\": \"baby wipes\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}"}
+{"id": "test-0165", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": \"OD-633817\", \"product_name\": \"rajma\", \"city\": \"Thane\", \"amount_inr\": null}"}
+{"id": "test-0166", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-643914\", \"product_name\": \"paneer\", \"city\": \"Navi Mumbai\", \"amount_inr\": null}"}
+{"id": "test-0167", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"neutral\", \"order_id\": \"SM195262\", \"product_name\": \"rajma\", \"city\": \"Greater Noida\", \"amount_inr\": null}"}
+{"id": "test-0168", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"SM448278\", \"product_name\": \"red chilli powder\", \"city\": \"Bhopal\", \"amount_inr\": 1212}"}
+{"id": "test-0169", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": 1200.5}"}
+{"id": "test-0170", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"IN-925075-A\", \"product_name\": null, \"city\": null, \"amount_inr\": 1601}"}
+{"id": "test-0171", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": \"IN-425786-A\", \"product_name\": \"milk\", \"city\": \"Noida\", \"amount_inr\": null}"}
+{"id": "test-0172", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"filter coffee\", \"city\": null, \"amount_inr\": 301}"}
+{"id": "test-0173", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"ORD832663\", \"product_name\": \"dog food\", \"city\": \"Hyderabad\", \"amount_inr\": 972}"}
+{"id": "test-0174", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"ORD708109\", \"product_name\": \"dishwash gel\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0175", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": 399}"}
+{"id": "test-0176", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"IN-879558-A\", \"product_name\": \"cashew nuts\", \"city\": \"Lucknow\", \"amount_inr\": null}"}
+{"id": "test-0177", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"OD-113866\", \"product_name\": \"sugar\", \"city\": \"Greater Noida\", \"amount_inr\": 862.75}"}
+{"id": "test-0178", "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD900803\", \"product_name\": null, \"city\": \"Nagpur\", \"amount_inr\": null}"}
+{"id": "test-0179", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"ORD667740\", \"product_name\": \"basmati rice\", \"city\": \"Mumbai\", \"amount_inr\": null}"}
+{"id": "test-0180", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"997459\", \"product_name\": \"detergent powder\", \"city\": \"Navi Mumbai\", \"amount_inr\": 500}"}
+{"id": "test-0181", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"IN-905927-A\", \"product_name\": null, \"city\": \"Faridabad\", \"amount_inr\": null}"}
+{"id": "test-0182", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": \"IN-572675-A\", \"product_name\": \"cumin seeds\", \"city\": \"Bhopal\", \"amount_inr\": 99}"}
+{"id": "test-0183", "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"746857\", \"product_name\": \"coconut oil\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}"}
+{"id": "test-0184", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"SM447634\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": 1599.5}"}
+{"id": "test-0185", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"286191\", \"product_name\": \"coconut oil\", \"city\": \"Bengaluru\", \"amount_inr\": 683}"}
+{"id": "test-0186", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"oat milk\", \"city\": \"Chennai\", \"amount_inr\": null}"}
+{"id": "test-0187", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"958485\", \"product_name\": \"green tea\", \"city\": \"Raipur\", \"amount_inr\": 283.75}"}
+{"id": "test-0188", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-459534-A\", \"product_name\": \"red chilli powder\", \"city\": null, \"amount_inr\": 182}"}
+{"id": "test-0189", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"OD-686440\", \"product_name\": null, \"city\": null, \"amount_inr\": 1313}"}
+{"id": "test-0190", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"Q345752X\", \"product_name\": \"baby wipes\", \"city\": \"Indore\", \"amount_inr\": 1089}"}
+{"id": "test-0191", "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"dishwash gel\", \"city\": \"Kolkata\", \"amount_inr\": 99}"}
+{"id": "test-0192", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"Q380286X\", \"product_name\": \"garam masala\", \"city\": \"Visakhapatnam\", \"amount_inr\": 1284}"}
+{"id": "test-0193", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"ORD488158\", \"product_name\": \"turmeric powder\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0194", "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM483558\", \"product_name\": \"chaar\", \"city\": \"Gurugram\", \"amount_inr\": 150}"}
+{"id": "test-0195", "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-812047\", \"product_name\": \"red chilli powder\", \"city\": \"Faridabad\", \"amount_inr\": null}"}
+{"id": "test-0196", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-885969\", \"product_name\": \"coconut oil\", \"city\": \"Gurugram\", \"amount_inr\": 1147}"}
+{"id": "test-0197", "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"ORD343174\", \"product_name\": \"daal\", \"city\": null, \"amount_inr\": 714}"}
+{"id": "test-0198", "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"neutral\", \"order_id\": \"OD-320585\", \"product_name\": \"cashew nuts\", \"city\": null, \"amount_inr\": 1051}"}
+{"id": "test-0199", "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"dishwash gel\", \"city\": null, \"amount_inr\": null}"}
+{"id": "test-0200", "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"negative\", \"order_id\": \"OD-824950\", \"product_name\": \"peanut butter\", \"city\": null, \"amount_inr\": null}"}

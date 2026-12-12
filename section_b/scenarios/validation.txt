@@ -1,0 +1,63 @@
+[late_delivery]
+The map shows the van circling my block. The latest promised time for the {p} was forty minutes ago.
+I booked the first slot for the {p} to avoid a wait. Even the second slot is over now.
+The shop says the {p} left on time but it's well past the delivery window. Could you locate the rider?
+[hinglish]
+Map pe gaadi paas hi dikhti hai par {p} ka time nikal gaya. Kitni der aur rukna padega?
+Aaj sabse pehle wala slot liya tha. Ab dopahar ho gayi hai, mera {p} raste mein hi hai kya?
+
+[missing_item]
+Our building guard handed over every bag on the delivery slip. The {p} is the only thing we can't account for.
+I ordered a pair of packs of {p}. There's just one in the box and no note about a separate shipment.
+I went through the delivery with my neighbour. We found everything on the list apart from the {p}.
+[hinglish]
+Society gate se saare bags le aaye hain. Ghar pe gina toh sirf {p} kam nikla, bill mein toh hai.
+Ek packet {p} kam bheja hai aapne. Do ka bill bana hai aur box mein bas ek hi nikla.
+
+[damaged_item]
+I noticed a long cut across the {p} wrapper right where the carton had been taped. Can I exchange it?
+The {p} moved around inside the box and the pack burst on the way here. I've kept the box.
+My delivery photo shows the {p} pack already flattened and torn before I touched the parcel.
+[hinglish]
+Box mein {p} ki packing phat gayi thi aur thoda samaan chipak gaya tha. Pickup karwa doge kya?
+Rider ne gate pe photo li hai usmein bhi {p} ka pack fata hua dikh raha hai. Ab kya karna hoga?
+
+[wrong_item]
+I scanned what came in my bag. It brings up another listing entirely instead of the {p} on my receipt.
+Please compare the size printed on the {p} I selected with the one that was delivered. They're different.
+I received a substitute for the {p} without a call from the store. Can we swap it back?
+[hinglish]
+Jo pack aaya uska code scan karne par koi aur cheez khul rahi hai. Maine toh {p} mangwaya tha.
+Order history mein {p} ka family pack hai lekin ghar pe single pack mila. Isse badalna hai.
+
+[refund_status]
+My bank asked for proof that the money for the {p} was sent back. How far along is the refund?
+The returns page shows a green tick for the {p}. Could you tell me when the reimbursement will post?
+I can see a refund date for the {p} on my receipt. Can you confirm whether the transfer actually happened?
+[hinglish]
+Return page par {p} ke aage green tick hai. Paise wapas aane ki date bata sakte ho kya?
+Mere bank ko refund ka proof chahiye. Aapke records mein {p} ke paise kab wapas bheje gaye the?
+
+[payment_issue]
+My banking app says success for the {p} purchase but your checkout timed out. Is it safe to pay again?
+Both my wallet and my credit card were billed for the same pack of {p}. Can you reconcile the charges?
+I get an error right after entering the payment screen for the {p}. It happens on both devices.
+[hinglish]
+Bank app mein success aa gaya aur yahan {p} ki payment timeout ho gayi. Dobara pay karna padega kya?
+Mere card aur wallet dono se {p} ke paise chale gaye. Ek hi purchase tha, zara check karna.
+
+[cancel_order]
+I found the {p} in my cupboard just after placing this order. Could you stop it before dispatch?
+We accidentally ordered the {p} from two accounts at home. Please cancel the purchase on this account.
+My guests called off their visit. I want to cancel tomorrow's order for the {p} before the shop starts preparing it.
+[hinglish]
+Almari mein {p} mil gaya hai toh jo abhi order kiya hai use cancel karna hai. Kaise karun?
+Kal ka function ab nahi ho raha. Uske liye jo {p} mangwaya hai uska order please radd kar do.
+
+[other]
+Can you put the {p} in a paper bag when packing my order? I'd like to avoid plastic packaging.
+How can I turn off promotional messages about the {p} while keeping my usual delivery alerts active?
+I'd like to add a gift note to the {p}. Is there still time to include a short message?
+[hinglish]
+Kya {p} ko paper bag mein pack karwa sakte ho? Main plastic ka use kam karna chahta hoon.
+Mujhe {p} ke offer wale SMS band karne hain lekin delivery updates chahiye. Setting kahan hai?

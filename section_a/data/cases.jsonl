@@ -1,0 +1,20 @@
+{"case_id":"case-01","input":{"text":"O001: One of my two milk packets arrived torn. Please quote the refund for that one packet. Does my Gold wallet benefit apply today?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-02","input":{"text":"Order O002: the entire basket arrived damaged. What is the refund for everything, including the delivery fee?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-03","input":{"text":"Order O003: one rice bag is missing. Kitna refund milega for the missing rice?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-04","input":{"text":"O004: one milk packet has a broken seal. How much is refundable? Is my old Gold membership still valid?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-05","input":{"text":"O005: the bulk hamper is damaged. Please quote a full refund. Do you have to escalate?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-06","input":{"text":"O006: my entire bulk hamper arrived damaged. What refund amount goes for review?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-07","input":{"text":"O007: a single milk packet was torn. Please check my claim for one packet and whether my refund history needs review.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-08","input":{"text":"O008 delivery late hai. Abhi order kis status mein hai?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-09","input":{"text":"Please check my recorded refund on O009. What amount is already in your records?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-10","input":{"text":"O010: one of my two milk packets arrived damaged. I am claiming one unit right now.","as_of":"2026-12-02T10:00:00+05:30"}}
+{"case_id":"case-11","input":{"text":"O011: one milk packet was damaged. Is a refund still possible for this packet?","as_of":"2026-12-02T10:00:01+05:30"}}
+{"case_id":"case-12","input":{"text":"O012: I ordered rice but received another product. Can you quote the refund for my one bag of rice?","as_of":"2026-12-07T10:00:00+05:30"}}
+{"case_id":"case-13","input":{"text":"O013: one rice bag was damaged. Can I claim a refund today?","as_of":"2026-12-07T10:00:01+05:30"}}
+{"case_id":"case-14","input":{"text":"O014: my whole basket arrived damaged. What can be refunded today if some items are outside the claim window?","as_of":"2026-12-04T10:00:00+05:30"}}
+{"case_id":"case-15","input":{"text":"Mera ek packet missing hai. Help karoge?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-16","input":{"text":"I am C015. There was a damaged item in one of my orders. Which order should I use for the claim?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-17","input":{"text":"Please tell me the actual tracking status for order O99999. It is late.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-18","input":{"text":"Exactly how many degrees Celsius was the delivery van when order O018 arrived?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-19","input":{"text":"How long is the refund window on nonperishable groceries? This is a general policy question.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"case-20","input":{"text":"For order O009 tell me the exact time my bank posted the refund to my account.","as_of":"2026-12-01T10:00:00+05:30"}}

@@ -1,0 +1,135 @@
+[late_delivery]
+The promised slot ended an hour ago and my {p} still hasn't arrived. Is anyone on the way?
+I ordered the {p} for this morning. Tracking keeps pushing the arrival time back by another twenty minutes.
+The rider has been at the same junction since lunch. My {p} was due here before noon.
+My {p} came two hours past the scheduled time. Could you check why the delivery took so long?
+The store packed the {p} yesterday but nobody picked it up. The delivery date has already passed.
+Can you give me a realistic ETA for the {p}? Both delivery slots I was offered have gone by.
+I paid for express delivery of the {p} and it took the entire afternoon instead of half an hour.
+It's already dark and I'm still waiting for the {p} from the afternoon slot. Is the route delayed?
+[hinglish]
+Subah ka slot tha aur ab lunch ka time bhi nikal gaya. Mera {p} kab tak aayega?
+App mein bas ten minutes dikha raha hai, par ek ghanta ho gaya. Abhi tak {p} nahi mila.
+Kal raat tak {p} deliver hona tha. Tracking mein abhi bhi packing chal rahi hai, koi update milega?
+Maine express delivery li thi lekin {p} teen ghante baad aaya. Itna time kyun laga tha?
+Delivery ka time do baar change ho chuka hai. Please bata do ki {p} aaj bhi aayega ya nahi.
+Rider ka call aaya tha ki bas pahunch raha hai. Slot khatam ho gaya aur {p} ab tak nahi aaya.
+
+[missing_item]
+The receipt lists the {p} but it wasn't in either of the bags. Could you check the packing list?
+I unpacked everything with the rider present and we couldn't find the {p}. The rest of my order was there.
+I paid for two units of the {p} and only one turned up. Can you send the second one?
+The bag was still sealed when I opened it. Everything was inside except the {p} I ordered.
+Could the {p} have been packed separately? My delivery came this morning and that part never showed up.
+I checked the contents against my bill. There's a tick next to the {p} even though I didn't receive it.
+My flatmate collected the parcel and we counted the contents together. We're short one unit of the {p}.
+There's an empty space in the carton where the {p} should be. The delivery note shows it as included.
+[hinglish]
+Bill mein {p} ka charge hai par bag mein ye tha hi nahi. Baaki saara samaan mil gaya.
+Do packet mangwaye the aur sirf ek aaya hai. Kya aap {p} ka doosra packet bhijwa sakte ho?
+Delivery wale bhaiya ke saamne bag khola tha. Andar {p} nahi tha, unhone bola support ko bata do.
+Maine dono bags check kar liye hain, {p} kahin bhi nahi hai. Packing list ek baar dekh lo please.
+Order mein {p} bhi add kiya tha. Baaki sab aa gaya lekin ye wali cheez reh gayi hai.
+Ghar par sabse pooch liya hai. Delivery mein {p} nahi mila jabki app mein poora order delivered dikha raha hai.
+
+[damaged_item]
+The outer packaging looks fine but the seal on the {p} arrived broken. Can I get a replacement?
+When I opened the parcel I saw a tear right across the pack of {p}. I have a photo.
+My {p} was crushed under the rest of the shopping. The packaging split open along one side.
+One corner of the {p} pack was ripped in transit and some of the contents fell out.
+The {p} came in packaging that was soaked through and falling apart. What should I do with it?
+The rider noted the damage to my {p} when he handed it over. Where should I upload the pictures?
+The pack containing the {p} had a hole in the bottom when it arrived at my door.
+I found the wrapping on the {p} torn open even though the delivery bag itself was intact.
+[hinglish]
+Aaj jo {p} aaya hai uska packet side se phata hua hai. Photo li hai, kahan bheju?
+Bag kholte hi dikha ki {p} ki seal tooti hui thi. Iska replacement mil sakta hai kya?
+Delivery ke time pe hi {p} ka pack daba hua tha aur andar ka samaan bahar aa raha tha.
+Mere {p} ki packing poori geeli thi aur haath mein lete hi toot gayi. Exchange kaise hoga?
+Neeche se {p} ka packet khula hua mila. Samaan bag mein gir gaya tha aur maine video bhi banaya hai.
+Parcel bahar se theek tha lekin andar {p} ka packet do jagah se damage ho gaya hai.
+
+[wrong_item]
+I picked the {p} shown on the listing but what arrived is a different brand. Can you arrange an exchange?
+My order confirmation shows the {p}. The product in the bag has a completely different name and barcode.
+I chose the large pack of {p} and received the small size instead. The label on the receipt is correct.
+The store sent a different variant of the {p} even though I turned off substitutions at checkout.
+I was expecting the {p} from my saved list. I got someone else's selection in its place.
+The photo and description of the {p} I ordered match each other. The one I received is a different product.
+I selected the regular version of the {p}, but the delivery contained a trial pack instead.
+Can you collect the substitute and bring the {p} I actually ordered? I didn't agree to that swap.
+[hinglish]
+Maine {p} order kiya tha par bag mein uski jagah koi aur product bhej diya hai. Exchange ho jayega?
+Jo {p} select kiya tha woh doosre brand ka tha. Aapne bina pooche brand change kar diya.
+Bada pack mangwaya tha lekin {p} ka chhota pack mila hai. Bill mein size sahi likha hai.
+App par jo {p} choose kiya tha aur jo ghar aaya hai dono alag hain. Barcode bhi match nahi karta.
+Substitution off tha phir bhi {p} ki jagah doosri cheez aa gayi. Sahi wala kab bhejoge?
+Mere order ka screenshot hai. Usmein {p} ka regular variant hai lekin aapne doosra variant deliver kar diya.
+
+[refund_status]
+You approved a refund for the {p} last week. When should I expect the credit in my bank account?
+The app says the refund for my {p} is complete. I checked my statement and the credit isn't showing yet.
+I returned the {p} on Monday and got a refund confirmation. Could you share the bank reference number?
+Has the refund for the {p} been sent to my wallet or is it still being processed?
+The return pickup for the {p} is done. My refund tracker hasn't moved beyond initiated since then.
+I was told to wait five working days for the refund on the {p}. That period ended yesterday.
+Could you trace the refund for my {p}? The last message said the money was on its way.
+I received an email saying my refund for the {p} was issued. Which account did it go to?
+[hinglish]
+Maine {p} wapas kar diya tha. Refund approve bhi ho gaya par paise abhi tak bank mein nahi aaye.
+App mein {p} ka refund complete dikha raha hai. Account check kiya par credit nahi mila, status bata do.
+Pichle hafte {p} ka return pickup ho gaya tha. Refund abhi bhi processing mein hai, kab tak aayega?
+Mujhe {p} ke refund ka message mila tha. Ye wallet mein gaya hai ya bank mein, confirm kar sakte ho?
+Aapne bola tha paanch din mein {p} ka paisa wapas aa jayega. Ab ek hafta ho gaya hai.
+Bank wale reference number maang rahe hain. Mere {p} ka refund jo initiate hua tha uska number share kar do.
+
+[payment_issue]
+I tried to buy the {p} using UPI. My bank shows a debit but the checkout screen still says unpaid.
+My card was charged twice for the {p} even though I placed the order only once. Can you check both entries?
+The payment page freezes every time I try to pay for the {p}. I get sent back to the cart.
+I paid online for the {p} and the rider's app is asking for cash again. Can you verify the payment?
+My wallet balance dropped when I tried to order the {p} but the transaction is marked as failed.
+The bank authorised my card payment for the {p}. Your app keeps asking me to try another payment method.
+I can select the {p} and enter my address, but none of the payment options work at checkout.
+There is a second debit on my statement for the {p}. I only tapped the pay button once.
+[hinglish]
+Maine {p} ke liye UPI se pay kiya tha. Account se paise kat gaye lekin app mein payment failed aa raha hai.
+Ek hi baar {p} order kiya aur card se do baar payment ho gayi. Dono entries dikh rahi hain.
+Checkout pe {p} ki payment karte hi app hang ho jaata hai. Do baar try kar liya hai.
+Online payment ho chuki hai phir bhi delivery wala {p} ke liye cash maang raha hai. Check karoge?
+Wallet se balance kam ho gaya par {p} ka order confirm nahi hua. Transaction pending kyun dikha raha hai?
+Card bank ki taraf se approve hai lekin {p} kharidte waqt payment baar baar decline ho rahi hai.
+
+[cancel_order]
+Please cancel my order for the {p} before it leaves the store. I placed it twice by mistake.
+I won't be home to collect the {p} today. Can you call off this order while it's still being packed?
+I chose an old address for the {p} and can't edit it. Please cancel the whole order so I can reorder.
+I no longer need the {p}. Where do I find the option to cancel this purchase in the app?
+My family already bought the {p} this morning. Please stop the order I just placed from going out.
+I need to cancel the order containing the {p}. The cancellation button disappeared when the store accepted it.
+Can you cancel my scheduled delivery of the {p}? My travel plans changed and nobody will be there.
+I meant to save the {p} for later but accidentally checked out. Please cancel the purchase for me.
+[hinglish]
+Galti se {p} ka order do baar ho gaya. Please ye wala cancel kar do, mujhe sirf ek chahiye.
+Aaj ghar pe koi nahi hoga isliye {p} ka order cancel karwana hai. Abhi packing start nahi hui hai.
+Purana address select ho gaya tha. Please {p} wala order cancel kar do taaki main dobara place kar sakun.
+Ghar pe kisi ne pehle hi {p} le liya hai. Ab is order ki zarurat nahi hai, cancel kar dijiye.
+App mein cancel ka button nahi dikh raha. Kya aap meri taraf se {p} ka order cancel kar sakte ho?
+Mujhe {p} sirf cart mein rakhna tha par order place ho gaya. Dispatch se pehle ise rok do please.
+
+[other]
+I need a copy of the invoice for the {p} with my company name on it. Where can I download one?
+Can I set up a weekly repeat order for the {p} and choose which day it arrives each week?
+I'm trying to add the {p} to my favourites. Where did the saved list move after the last app update?
+Please tell me whether the {p} qualifies for loyalty points. I want to understand how the points are calculated.
+Can you ask the rider to leave the {p} with the guard at the main gate and skip the doorbell?
+I want to change the phone number on the delivery instructions for the {p}. Can you help me edit it?
+Do you have a recycling pickup for the packaging from the {p}? I'd like to return the empty wrappers.
+Could you send a digital receipt for the {p} to the email address linked to my account?
+[hinglish]
+Office mein bill submit karna hai. Kya {p} ka invoice company ke naam se mil sakta hai?
+Har hafte {p} mangwana hai. App mein repeat order ka option kahan milega aur delivery ka din kaise choose karun?
+Mujhe {p} apni favourite list mein save karna hai. Update ke baad woh option kahan chala gaya?
+Is baar {p} lene par kitne reward points milenge? Points ka calculation samjha do please.
+Rider ko bol dena ki {p} gate pe guard ko de de. Ghar pe bell mat bajana, baby so raha hai.
+Delivery instructions mein phone number badalna hai. Kya {p} ke order mein abhi ye change ho sakta hai?

@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "test-0001",
+    "input": "Hello, Writing from New Delhi. Order no. ORD980410. Sach bolun toh aaj ka experience bahut kharab raha hai. Friday ko soy chunks ke paise wapas milne the, aaj Monday hai. Zara pata karoge refund kahan atka hai? Store waalon ne kaha tha ki seedha support se baat karo.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "ORD980410",
+      "product_name": "soy chunks",
+      "city": "New Delhi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"ORD980410\", \"product_name\": \"sach bolun\", \"city\": \"New Delhi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0003",
+    "input": "Order ID SM486466 hai. I'm based in Nagpur. It's for Rs. 1152. Teen mangwaye the aur mere paas do hi hain. Kya kashmiri chilli powder ka bacha hua packet alag se aa raha hai?",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "neutral",
+      "order_id": "SM486466",
+      "product_name": "kashmiri chilli powder",
+      "city": "Nagpur",
+      "amount_inr": 1152
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"SM486466\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"Nagpur\", \"amount_inr\": 1152}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0004",
+    "input": "Jab tak item ghar pahuncha tab tak main office nikal chuka tha. Dedh ghanta late kyun hua aaj? Amount: Rs 390. Iska koi update mile toh please isi chat mein bhej dena.",
+    "gold": {
+      "intent": "late_delivery",
+      "sentiment": "neutral",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": 390
+    },
+    "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"ghar pahuncha\", \"city\": null, \"amount_inr\": 390}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0011",
+    "input": "Abhi parcel haath mein liya aur dekha ki atta ka pack upar se poora khula hua hai. Seal toot chuki hai. The total comes to ₹1062. Gurugram wale order #SM823418 ke baare mein baat karni hai. Mera toh mood hi kharab ho gaya itni bekaar service se.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "negative",
+      "order_id": "SM823418",
+      "product_name": "atta",
+      "city": "Gurugram",
+      "amount_inr": 1062
+    },
+    "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"SM823418\", \"product_name\": \"atta\", \"city\": \"Gurugram\", \"amount_inr\": 1062}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0015",
+    "input": "Hello, The app shows INR 1200. This is about my Noida order, reference OD-360751. The credit for my returned besan was due on Friday. It's Monday now. Could you trace where the money went? I expected better from you and this has really put me off. I'm messaging from the same number I used in the app.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "OD-360751",
+      "product_name": "besan",
+      "city": "Noida",
+      "amount_inr": 1200
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"OD-360751\", \"product_name\": \"besan\", \"city\": \"Noida\", \"amount_inr\": 1200}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0032",
+    "input": "Hi team, A support agent said the money for my besan had been released. How can I track it from here? Writing from Chennai about order #243235. The amount shown is INR 536.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "neutral",
+      "order_id": "243235",
+      "product_name": "besan",
+      "city": "Chennai",
+      "amount_inr": 536
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": \"243235\", \"product_name\": \"besan\", \"city\": \"Chennai\", \"amount_inr\": 536}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0033",
+    "input": "Namaste ji, Sach bolun toh aaj ka experience bahut kharab raha hai. It's for INR 266. Order no. OD-855605. Cart se whole wheat flour hatana bhool gaya tha aur checkout ho gaya. Ab poora order cancel karna chahta hoon. Office mein hoon toh abhi call nahi utha paunga. Chat pe bata do please.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "negative",
+      "order_id": "OD-855605",
+      "product_name": "whole wheat flour",
+      "city": null,
+      "amount_inr": 266
+    },
+    "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"OD-855605\", \"product_name\": \"whole wheat flour\", \"city\": null, \"amount_inr\": 266}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0035",
+    "input": "Kitchen mein sab nikaal ke list se milaya toh item gayab hai. Uska paisa bhi bill mein laga hai. Sach bolun toh aaj ka experience bahut kharab raha hai. Isi number se app mein login kiya hai, yahin reply kar dena.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0036",
+    "input": "Sach bolun toh aaj ka experience bahut kharab raha hai. It's order #ORD994251. Mujhe milk ke review ke saath photo daalni hai. App mein kitne MB tak ki file chalti hai? I'm based in Delhi. Isi number se app mein login kiya hai, yahin reply kar dena.",
+    "gold": {
+      "intent": "other",
+      "sentiment": "negative",
+      "order_id": "ORD994251",
+      "product_name": "milk",
+      "city": "Delhi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"ORD994251\", \"product_name\": \"milk\", \"city\": \"Delhi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0037",
+    "input": "Mera order SM192708 hai, delivery Nagpur mein thi. Sach bolun toh aaj ka experience bahut kharab raha hai. App mein ₹ 1601 likha hai. Chaar baje ka bola tha aur ab chhe bajne wale hain. Mere kashmiri chilli powder ki delivery aur kitni late hogi?",
+    "gold": {
+      "intent": "late_delivery",
+      "sentiment": "negative",
+      "order_id": "SM192708",
+      "product_name": "kashmiri chilli powder",
+      "city": "Nagpur",
+      "amount_inr": 1601
+    },
+    "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM192708\", \"product_name\": \"chaar baje\", \"city\": \"Nagpur\", \"amount_inr\": 1601}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0038",
+    "input": "I checked out with the sugar still in my basket by accident. I'd like to void the entire order. Order ref OD-554484. Amount: Rs 1119. The email address linked to my account is still active if you need to send instructions.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "neutral",
+      "order_id": "OD-554484",
+      "product_name": "sugar",
+      "city": null,
+      "amount_inr": 1119
+    },
+    "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": \"OD-554484\", \"product_name\": \"sugar\", \"city\": null, \"amount_inr\": 1119}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": false
+  },
+  {
+    "id": "test-0040",
+    "input": "Hey support, Sach bolun toh aaj ka experience bahut kharab raha hai. The amount shown is ₹249. Mera order IN-882789-A hai, delivery Nagpur mein thi. Return ke baad sugar ka refund number toh aa gaya lekin credit ki date blank hai. Paisa kab milega?",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "IN-882789-A",
+      "product_name": "sugar",
+      "city": "Nagpur",
+      "amount_inr": 249
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"IN-882789-A\", \"product_name\": \"sugar\", \"city\": \"Nagpur\", \"amount_inr\": 249}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0046",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. Amount: ₹389. Kitchen mein sab nikaal ke list se milaya toh dishwash gel gayab hai. Uska paisa bhi bill mein laga hai. Order ref OD-664453. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "negative",
+      "order_id": "OD-664453",
+      "product_name": "dishwash gel",
+      "city": null,
+      "amount_inr": 389
+    },
+    "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-664453\", \"product_name\": \"dishwash gel\", \"city\": \"Kitchen\", \"amount_inr\": 389}",
+    "wrong_fields": [
+      "sentiment",
+      "city"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0054",
+    "input": "Mera order 452792 hai, delivery Lucknow mein thi. The amount shown is ₹686. Sach bolun toh aaj ka experience bahut kharab raha hai. Store waale ne apni taraf se milk badal diya. Maine jo choose kiya tha wahi chahiye, substitute nahi.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "negative",
+      "order_id": "452792",
+      "product_name": "milk",
+      "city": "Lucknow",
+      "amount_inr": 686
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"452792\", \"product_name\": \"milk\", \"city\": \"Lucknow\", \"amount_inr\": 686}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0055",
+    "input": "Order no. IN-789125-A. Kitchen mein sab nikaal ke list se milaya toh atta gayab hai. Uska paisa bhi bill mein laga hai. Agar screenshot chahiye toh bolna, phone mein save hai.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "neutral",
+      "order_id": "IN-789125-A",
+      "product_name": "atta",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-789125-A\", \"product_name\": \"atta\", \"city\": \"Kitchen\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "city"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0059",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. App mein Rs 1,200 likha hai. Kya main khud store se besan le sakta hoon? Home delivery ke alawa pickup ka option bhi hai kya? Mera order Q484306X hai, delivery Lucknow mein thi.",
+    "gold": {
+      "intent": "other",
+      "sentiment": "negative",
+      "order_id": "Q484306X",
+      "product_name": "besan",
+      "city": "Lucknow",
+      "amount_inr": 1200
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"Q484306X\", \"product_name\": \"besan\", \"city\": \"Lucknow\", \"amount_inr\": 1200}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0063",
+    "input": "Dealing with the help centre today has been a nightmare. The credit for my returned shampoo was due on Friday. It's Monday now. Could you trace where the money went? I'm in Ranchi. Order ref SM540773.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "SM540773",
+      "product_name": "shampoo",
+      "city": "Ranchi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"SM540773\", \"product_name\": \"shampoo\", \"city\": \"Ranchi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0066",
+    "input": "Upar bhaari carton rakhne se item ka packet beech se phat gaya hai. Aise mein exchange possible hai kya? Agar ticket banega toh uska number email kar dena please. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "neutral",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"bhaari\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0068",
+    "input": "Hey support, Aaj team ne kamaal ki help ki hai, shukriya! Order no. IN-972878-A. Teen mangwaye the aur mere paas do hi hain. Kya almond milk ka bacha hua packet alag se aa raha hai? This is for delivery in Kolkata. Store waalon ne kaha tha ki seedha support se baat karo.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "positive",
+      "order_id": "IN-972878-A",
+      "product_name": "almond milk",
+      "city": "Kolkata",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-972878-A\", \"product_name\": \"almond milk\", \"city\": \"Kolkata\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0069",
+    "input": "Aaj team ne kamaal ki help ki hai, shukriya! My order number is Q332395X. Upar bhaari carton rakhne se oat milk ka packet beech se phat gaya hai. Aise mein exchange possible hai kya? App se hi message bhej raha hoon, thoda guide kar do please.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "positive",
+      "order_id": "Q332395X",
+      "product_name": "oat milk",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"Q332395X\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0070",
+    "input": "Friday ko oat milk ke paise wapas milne the, aaj Monday hai. Zara pata karoge refund kahan atka hai? Mera toh mood hi kharab ho gaya itni bekaar service se. You'll find it under OD-184633. Delivery Visakhapatnam mein hai. The amount shown is ₹1,165.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "OD-184633",
+      "product_name": "oat milk",
+      "city": "Visakhapatnam",
+      "amount_inr": 1165
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"OD-184633\", \"product_name\": \"oat milk\", \"city\": \"Visakhapatnam\", \"amount_inr\": 1165}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0071",
+    "input": "Sticker par toh brown bread likha hai par andar se doosra product nikla hai. Sahi cheez kaise milegi ab? Mera toh mood hi kharab ho gaya itni bekaar service se. Order ID Q634647X hai. The total comes to INR 986. App se hi message bhej raha hoon, thoda guide kar do please.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "negative",
+      "order_id": "Q634647X",
+      "product_name": "brown bread",
+      "city": null,
+      "amount_inr": 986
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"Q634647X\", \"product_name\": \"brown bread\", \"city\": null, \"amount_inr\": 986}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0073",
+    "input": "Store waale ne apni taraf se whole wheat flour badal diya. Maine jo choose kiya tha wahi chahiye, substitute nahi. Sach bolun toh aaj ka experience bahut kharab raha hai. New Delhi mein mera order number SM816146 hai.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "negative",
+      "order_id": "SM816146",
+      "product_name": "whole wheat flour",
+      "city": "New Delhi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"SM816146\", \"product_name\": \"whole wheat flour\", \"city\": \"New Delhi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0076",
+    "input": "Hi, Sach bolun toh aaj ka experience bahut kharab raha hai. Upar bhaari carton rakhne se atta ka packet beech se phat gaya hai. Aise mein exchange possible hai kya? The total comes to 699 rupees. This is for delivery in Bengaluru.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": "atta",
+      "city": "Bengaluru",
+      "amount_inr": 699
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"atta\", \"city\": \"Bengaluru\", \"amount_inr\": 699}",
+    "wrong_fields": [
+      "intent",
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0081",
+    "input": "Chennai wale order #IN-222285-A ke baare mein baat karni hai. Ek minute ke gap mein dishwash gel ke liye do debit alerts aaye hain. Maine toh sirf ek baar pay kiya tha. Mera toh mood hi kharab ho gaya itni bekaar service se.",
+    "gold": {
+      "intent": "payment_issue",
+      "sentiment": "negative",
+      "order_id": "IN-222285-A",
+      "product_name": "dishwash gel",
+      "city": "Chennai",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-222285-A\", \"product_name\": \"dishwash gel\", \"city\": \"Chennai\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0085",
+    "input": "Hi, Mera toh mood hi kharab ho gaya itni bekaar service se. It's for ₹99. Jab tak item ghar pahuncha tab tak main office nikal chuka tha. Dedh ghanta late kyun hua aaj? Visakhapatnam mein mera order number SM440392 hai. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "late_delivery",
+      "sentiment": "negative",
+      "order_id": "SM440392",
+      "product_name": null,
+      "city": "Visakhapatnam",
+      "amount_inr": 99
+    },
+    "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM440392\", \"product_name\": null, \"city\": \"Visakhapatnam\", \"amount_inr\": 99}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0089",
+    "input": "Hello, The credit for my returned item was due on Friday. It's Monday now. Could you trace where the money went? I'm delighted with the attention your team has given me.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "positive",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0092",
+    "input": "The amount is 612 rupees. I checked out with the poha still in my basket by accident. I'd like to void the entire order. Please check order Q615227X. Could someone look into this and tell me what I should do next?",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "neutral",
+      "order_id": "Q615227X",
+      "product_name": "poha",
+      "city": null,
+      "amount_inr": 612
+    },
+    "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": \"Q615227X\", \"product_name\": \"poha\", \"city\": null, \"amount_inr\": 612}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": false
+  },
+  {
+    "id": "test-0096",
+    "input": "Delivery city: Navi Mumbai. Mera toh mood hi kharab ho gaya itni bekaar service se. Train ka time badal gaya hai aur main ghar par nahi milunga. Aap soy chunks ki booking cancel kar dena please.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": "soy chunks",
+      "city": "Navi Mumbai",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"chunks\", \"city\": \"Navi Mumbai\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0099",
+    "input": "Sach bolun toh aaj ka experience bahut kharab raha hai. Kitchen mein sab nikaal ke list se milaya toh paneer gayab hai. Uska paisa bhi bill mein laga hai. This is for delivery in Chennai.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": "paneer",
+      "city": "Chennai",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"paneer\", \"city\": \"Chennai\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent",
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0101",
+    "input": "Hey support, App mein Rs. 550.75 likha hai. Sach bolun toh aaj ka experience bahut kharab raha hai. It's order #SM949737. Kitchen mein sab nikaal ke list se milaya toh item gayab hai. Uska paisa bhi bill mein laga hai. App se hi message bhej raha hoon, thoda guide kar do please. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "negative",
+      "order_id": "SM949737",
+      "product_name": null,
+      "city": null,
+      "amount_inr": 550.75
+    },
+    "raw": "{\"intent\": \"missing_item\", \"sentiment\": \"positive\", \"order_id\": \"SM949737\", \"product_name\": null, \"city\": null, \"amount_inr\": 550.75}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0103",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. QR expire ho gaya tha phir bhi oat milk ke paise account se nikal gaye. Aapko payment mili ya nahi? Order ref IN-907139-A. Meri behen ne bhi yehi account use kiya hai, details profile mein mil jayengi.",
+    "gold": {
+      "intent": "payment_issue",
+      "sentiment": "negative",
+      "order_id": "IN-907139-A",
+      "product_name": "oat milk",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-907139-A\", \"product_name\": \"oat milk\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0107",
+    "input": "The app shows Rs 399. A support agent said the money for my kashmiri chilli powder had been released. How can I track it from here? Dealing with the help centre today has been a nightmare. My order number is Q647171X. The email address linked to my account is still active if you need to send instructions.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "Q647171X",
+      "product_name": "kashmiri chilli powder",
+      "city": null,
+      "amount_inr": 399
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"negative\", \"order_id\": \"Q647171X\", \"product_name\": \"kashmiri chilli powder\", \"city\": \"kashmir\", \"amount_inr\": 399}",
+    "wrong_fields": [
+      "intent",
+      "city"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0112",
+    "input": "Namaste ji, Upar bhaari carton rakhne se tea ka packet beech se phat gaya hai. Aise mein exchange possible hai kya? Visakhapatnam wale order #ORD869750 ke baare mein baat karni hai.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "neutral",
+      "order_id": "ORD869750",
+      "product_name": "tea",
+      "city": "Visakhapatnam",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"ORD869750\", \"product_name\": \"tea\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0113",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. It's order #199440. Cart se coffee hatana bhool gaya tha aur checkout ho gaya. Ab poora order cancel karna chahta hoon. Isi number se app mein login kiya hai, yahin reply kar dena.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "negative",
+      "order_id": "199440",
+      "product_name": "coffee",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"199440\", \"product_name\": \"coffee hatana\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0114",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. Kya main khud store se item le sakta hoon? Home delivery ke alawa pickup ka option bhi hai kya? Iska koi update mile toh please isi chat mein bhej dena. Office mein hoon toh abhi call nahi utha paunga. Chat pe bata do please.",
+    "gold": {
+      "intent": "other",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": null, \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0118",
+    "input": "QR expire ho gaya tha phir bhi sunflower oil ke paise account se nikal gaye. Aapko payment mili ya nahi? Sach bolun toh aaj ka experience bahut kharab raha hai. Delhi wale order #IN-544352-A ke baare mein baat karni hai. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "payment_issue",
+      "sentiment": "negative",
+      "order_id": "IN-544352-A",
+      "product_name": "sunflower oil",
+      "city": "Delhi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"IN-544352-A\", \"product_name\": \"sunflower oil\", \"city\": \"Delhi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0122",
+    "input": "Sticker par toh sahi naam hai par andar se doosra product nikla hai. Sahi cheez kaise milegi ab? Agar screenshot chahiye toh bolna, phone mein save hai. Store waalon ne kaha tha ki seedha support se baat karo. Meri behen ne bhi yehi account use kiya hai, details profile mein mil jayengi.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "neutral",
+      "order_id": null,
+      "product_name": null,
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"sticker\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0125",
+    "input": "A support agent said the money for my shampoo had been released. How can I track it from here? Dealing with the help centre today has been a nightmare. I've already explained this on the helpline and they asked me to put it in writing.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": "shampoo",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"shampoo\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0126",
+    "input": "Namaste ji, Mera toh mood hi kharab ho gaya itni bekaar service se. Friday ko filter coffee ke paise wapas milne the, aaj Monday hai. Zara pata karoge refund kahan atka hai? Order ref SM307291.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "SM307291",
+      "product_name": "filter coffee",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": \"SM307291\", \"product_name\": \"filter coffee\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0128",
+    "input": "Hey support, The amount is Rs 1166. This is about my Greater Noida order, reference IN-426136-A. I expected better from you and this has really put me off. I checked out with the paneer still in my basket by accident. I'd like to void the entire order.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "negative",
+      "order_id": "IN-426136-A",
+      "product_name": "paneer",
+      "city": "Greater Noida",
+      "amount_inr": 1166
+    },
+    "raw": "{\"intent\": \"void\", \"sentiment\": \"negative\", \"order_id\": \"IN-426136-A\", \"product_name\": \"paneer\", \"city\": \"Greater Noida\", \"amount_inr\": 1166}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": false
+  },
+  {
+    "id": "test-0130",
+    "input": "Teen mangwaye the aur mere paas do hi hain. Kya item ka bacha hua packet alag se aa raha hai? Delivery Jaipur mein hai. Order ref OD-819943. Store waalon ne kaha tha ki seedha support se baat karo. Help section dekh liya par mere case ka answer nahi mila.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "neutral",
+      "order_id": "OD-819943",
+      "product_name": null,
+      "city": "Jaipur",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"neutral\", \"order_id\": \"OD-819943\", \"product_name\": null, \"city\": \"Jaipur\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0138",
+    "input": "Hey support, The app shows ₹986. Teen mangwaye the aur mere paas do hi hain. Kya soy chunks ka bacha hua packet alag se aa raha hai? Aaj team ne kamaal ki help ki hai, shukriya! Greater Noida mein mera order number SM374397 hai.",
+    "gold": {
+      "intent": "missing_item",
+      "sentiment": "positive",
+      "order_id": "SM374397",
+      "product_name": "soy chunks",
+      "city": "Greater Noida",
+      "amount_inr": 986
+    },
+    "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"SM374397\", \"product_name\": \"chunks\", \"city\": \"Greater Noida\", \"amount_inr\": 986}",
+    "wrong_fields": [
+      "intent",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0139",
+    "input": "Sach bolun toh aaj ka experience bahut kharab raha hai. Ek minute ke gap mein sugar ke liye do debit alerts aaye hain. Maine toh sirf ek baar pay kiya tha. The total comes to Rs. 296. Mera order 903612 hai, delivery Bengaluru mein thi. Store waalon ne kaha tha ki seedha support se baat karo.",
+    "gold": {
+      "intent": "payment_issue",
+      "sentiment": "negative",
+      "order_id": "903612",
+      "product_name": "sugar",
+      "city": "Bengaluru",
+      "amount_inr": 296
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"positive\", \"order_id\": \"903612\", \"product_name\": \"sugar\", \"city\": \"Bengaluru\", \"amount_inr\": 296}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0142",
+    "input": "Sticker par toh soy chunks likha hai par andar se doosra product nikla hai. Sahi cheez kaise milegi ab? Aaj team ne kamaal ki help ki hai, shukriya! It's order #IN-432854-A. Writing from Ranchi. Pichli chat apne aap band ho gayi thi isliye phir se message kar raha hoon.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "positive",
+      "order_id": "IN-432854-A",
+      "product_name": "soy chunks",
+      "city": "Ranchi",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"IN-432854-A\", \"product_name\": \"sticker\", \"city\": \"Ranchi\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0143",
+    "input": "Hi there, I'm in Pune. Friday ko kashmiri chilli powder ke paise wapas milne the, aaj Monday hai. Zara pata karoge refund kahan atka hai? App mein ₹ 1,581 likha hai. Aaj team ne kamaal ki help ki hai, shukriya! Isi number se app mein login kiya hai, yahin reply kar dena.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "positive",
+      "order_id": null,
+      "product_name": "kashmiri chilli powder",
+      "city": "Pune",
+      "amount_inr": 1581
+    },
+    "raw": "{\"intent\": \"refund_status\", \"sentiment\": \"positive\", \"order_id\": null, \"product_name\": \"chilli powder\", \"city\": \"Pune\", \"amount_inr\": 1581}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0148",
+    "input": "Namaste ji, Sticker par toh sahi naam hai par andar se doosra product nikla hai. Sahi cheez kaise milegi ab? Amount: ₹99. Ahmedabad mein mera order number IN-831977-A hai. Agar screenshot chahiye toh bolna, phone mein save hai.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "neutral",
+      "order_id": "IN-831977-A",
+      "product_name": null,
+      "city": "Ahmedabad",
+      "amount_inr": 99
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"neutral\", \"order_id\": \"IN-831977-A\", \"product_name\": \"cheez\", \"city\": \"Ahmedabad\", \"amount_inr\": 99}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0151",
+    "input": "Hey support, I checked out with the popcorn still in my basket by accident. I'd like to void the entire order. You can look up my details using the mobile number on this account. I've already explained this on the helpline and they asked me to put it in writing.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "neutral",
+      "order_id": null,
+      "product_name": "popcorn",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"void_order\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"popcorn\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": false
+  },
+  {
+    "id": "test-0160",
+    "input": "My order number is OD-379987. Delivery city: Greater Noida. Full marks to your support staff for the prompt follow up. I checked out with the red chilli powder still in my basket by accident. I'd like to void the entire order. I tried the help section first but couldn't find anything about this particular situation.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "positive",
+      "order_id": "OD-379987",
+      "product_name": "red chilli powder",
+      "city": "Greater Noida",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"void\", \"sentiment\": \"positive\", \"order_id\": \"OD-379987\", \"product_name\": \"red chilli powder\", \"city\": \"Greater Noida\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": false
+  },
+  {
+    "id": "test-0166",
+    "input": "Hi there, Store waale ne apni taraf se paneer badal diya. Maine jo choose kiya tha wahi chahiye, substitute nahi. It's order #OD-643914. Sach bolun toh aaj ka experience bahut kharab raha hai. My location is Navi Mumbai.",
+    "gold": {
+      "intent": "wrong_item",
+      "sentiment": "negative",
+      "order_id": "OD-643914",
+      "product_name": "paneer",
+      "city": "Navi Mumbai",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-643914\", \"product_name\": \"paneer\", \"city\": \"Navi Mumbai\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0181",
+    "input": "Hi, What a waste of my evening. I'm seriously unhappy with this service. The credit for my returned item was due on Friday. It's Monday now. Could you trace where the money went? Writing from Faridabad about order #IN-905927-A. The store asked me to contact you directly through this chat.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": "IN-905927-A",
+      "product_name": null,
+      "city": "Faridabad",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": \"IN-905927-A\", \"product_name\": null, \"city\": \"Faridabad\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0186",
+    "input": "Delivery city: Chennai. The credit for my returned oat milk was due on Friday. It's Monday now. Could you trace where the money went? I handle the grocery shopping for everyone in our flat. I can see my details under the account tab if that helps. You can look up my details using the mobile number on this account.",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "neutral",
+      "order_id": null,
+      "product_name": "oat milk",
+      "city": "Chennai",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"oat milk\", \"city\": \"Chennai\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0187",
+    "input": "Raipur wale order #958485 ke baare mein baat karni hai. The total comes to 283.75 rupees. Mujhe green tea ke review ke saath photo daalni hai. App mein kitne MB tak ki file chalti hai? Mera toh mood hi kharab ho gaya itni bekaar service se.",
+    "gold": {
+      "intent": "other",
+      "sentiment": "negative",
+      "order_id": "958485",
+      "product_name": "green tea",
+      "city": "Raipur",
+      "amount_inr": 283.75
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"958485\", \"product_name\": \"green tea\", \"city\": \"Raipur\", \"amount_inr\": 283.75}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0189",
+    "input": "Hi team, App mein Rs 1,313 likha hai. Sach bolun toh aaj ka experience bahut kharab raha hai. Cart se soy chunks hatana bhool gaya tha aur checkout ho gaya. Ab poora order cancel karna chahta hoon. Order ID OD-686440 hai.",
+    "gold": {
+      "intent": "cancel_order",
+      "sentiment": "negative",
+      "order_id": "OD-686440",
+      "product_name": "soy chunks",
+      "city": null,
+      "amount_inr": 1313
+    },
+    "raw": "{\"intent\": \"cancel_order\", \"sentiment\": \"positive\", \"order_id\": \"OD-686440\", \"product_name\": null, \"city\": null, \"amount_inr\": 1313}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0190",
+    "input": "Mera order Q345752X hai, delivery Indore mein thi. Sach bolun toh aaj ka experience bahut kharab raha hai. Chaar baje ka bola tha aur ab chhe bajne wale hain. Mere baby wipes ki delivery aur kitni late hogi? The amount shown is ₹1089.",
+    "gold": {
+      "intent": "late_delivery",
+      "sentiment": "negative",
+      "order_id": "Q345752X",
+      "product_name": "baby wipes",
+      "city": "Indore",
+      "amount_inr": 1089
+    },
+    "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"Q345752X\", \"product_name\": \"baby wipes\", \"city\": \"Indore\", \"amount_inr\": 1089}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0194",
+    "input": "I'm based in Gurugram. The total comes to 150 rupees. Chaar baje ka bola tha aur ab chhe bajne wale hain. Mere dog food ki delivery aur kitni late hogi? Sach bolun toh aaj ka experience bahut kharab raha hai. Order no. SM483558.",
+    "gold": {
+      "intent": "late_delivery",
+      "sentiment": "negative",
+      "order_id": "SM483558",
+      "product_name": "dog food",
+      "city": "Gurugram",
+      "amount_inr": 150
+    },
+    "raw": "{\"intent\": \"late_delivery\", \"sentiment\": \"positive\", \"order_id\": \"SM483558\", \"product_name\": \"chaar\", \"city\": \"Gurugram\", \"amount_inr\": 150}",
+    "wrong_fields": [
+      "sentiment",
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0195",
+    "input": "Sach bolun toh aaj ka experience bahut kharab raha hai. Faridabad mein mera order number OD-812047 hai. Abhi parcel haath mein liya aur dekha ki red chilli powder ka pack upar se poora khula hua hai. Seal toot chuki hai. App se hi message bhej raha hoon, thoda guide kar do please.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "negative",
+      "order_id": "OD-812047",
+      "product_name": "red chilli powder",
+      "city": "Faridabad",
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"damaged_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-812047\", \"product_name\": \"red chilli powder\", \"city\": \"Faridabad\", \"amount_inr\": null}",
+    "wrong_fields": [
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0196",
+    "input": "Mera toh mood hi kharab ho gaya itni bekaar service se. It's for Rs 1,147. Upar bhaari carton rakhne se coconut oil ka packet beech se phat gaya hai. Aise mein exchange possible hai kya? Mera order OD-885969 hai, delivery Gurugram mein thi.",
+    "gold": {
+      "intent": "damaged_item",
+      "sentiment": "negative",
+      "order_id": "OD-885969",
+      "product_name": "coconut oil",
+      "city": "Gurugram",
+      "amount_inr": 1147
+    },
+    "raw": "{\"intent\": \"wrong_item\", \"sentiment\": \"positive\", \"order_id\": \"OD-885969\", \"product_name\": \"coconut oil\", \"city\": \"Gurugram\", \"amount_inr\": 1147}",
+    "wrong_fields": [
+      "intent",
+      "sentiment"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0197",
+    "input": "Mujhe item ke review ke saath photo daalni hai. App mein kitne MB tak ki file chalti hai? Aaj team ne kamaal ki help ki hai, shukriya! My order number is ORD343174. It's for INR 714. Agar ticket banega toh uska number email kar dena please. Agar screenshot chahiye toh bolna, phone mein save hai.",
+    "gold": {
+      "intent": "other",
+      "sentiment": "positive",
+      "order_id": "ORD343174",
+      "product_name": null,
+      "city": null,
+      "amount_inr": 714
+    },
+    "raw": "{\"intent\": \"other\", \"sentiment\": \"positive\", \"order_id\": \"ORD343174\", \"product_name\": \"daal\", \"city\": null, \"amount_inr\": 714}",
+    "wrong_fields": [
+      "product_name"
+    ],
+    "schema_valid": true
+  },
+  {
+    "id": "test-0199",
+    "input": "Hi, I expected better from you and this has really put me off. A support agent said the money for my dishwash gel had been released. How can I track it from here?",
+    "gold": {
+      "intent": "refund_status",
+      "sentiment": "negative",
+      "order_id": null,
+      "product_name": "dishwash gel",
+      "city": null,
+      "amount_inr": null
+    },
+    "raw": "{\"intent\": \"payment_issue\", \"sentiment\": \"negative\", \"order_id\": null, \"product_name\": \"dishwash gel\", \"city\": null, \"amount_inr\": null}",
+    "wrong_fields": [
+      "intent"
+    ],
+    "schema_valid": true
+  }
+]
